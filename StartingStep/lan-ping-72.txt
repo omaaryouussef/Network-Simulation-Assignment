@@ -1,0 +1,193 @@
+-- Using default output directory /home/omar/ns-allinone-3.42/ns-3.42/build
+-- [33mProceeding without cmake-format[0m
+-- find_external_library: SQLite3 was found.
+-- [33mdocs: doxygen documentation not enabled due to missing dependencies: doxygen dot dia[0m
+-- Failed to locate sphinx-build executable (missing: SPHINX_EXECUTABLE) 
+-- [33mdocs: sphinx documentation not enabled due to missing dependencies: Sphinx epstopdf pdflatex latexmk convert dvipng dia[0m
+-- Precompiled headers were enabled
+-- Processing src/antenna
+-- Standard library Bessel function has been found
+-- Processing src/aodv
+-- Processing src/applications
+-- Processing src/bridge
+-- Processing src/brite
+-- [33mSkipping src/brite[0m
+-- Processing src/buildings
+-- Processing src/click
+-- [33mSkipping src/click[0m
+-- Processing src/config-store
+-- Processing src/core
+-- Boost Units have been found.
+-- Processing src/csma
+-- Processing src/csma-layout
+-- Processing src/dsdv
+-- Processing src/dsr
+-- Processing src/energy
+-- Processing src/fd-net-device
+-- Checking for module 'libdpdk'
+--   No package 'libdpdk' found
+-- Processing src/flow-monitor
+-- Processing src/internet
+-- Processing src/internet-apps
+-- Processing src/lr-wpan
+-- Processing src/lte
+-- Processing src/mesh
+-- Processing src/mobility
+-- Processing src/netanim
+-- Processing src/network
+-- Processing src/nix-vector-routing
+-- Processing src/olsr
+-- Processing src/openflow
+-- [33mSkipping src/openflow[0m
+-- Processing src/point-to-point
+-- Processing src/point-to-point-layout
+-- Processing src/propagation
+-- Processing src/sixlowpan
+-- Processing src/spectrum
+-- Processing src/stats
+-- Processing src/tap-bridge
+-- Processing src/topology-read
+-- Processing src/traffic-control
+-- Processing src/uan
+-- Processing src/virtual-net-device
+-- Processing src/wifi
+-- Processing src/wimax
+-- ---- Summary of ns-3 settings:
+Build profile                 : default
+Build directory               : /home/omar/ns-allinone-3.42/ns-3.42/build
+Build with runtime asserts    : [32mON[0m
+Build with runtime logging    : [32mON[0m
+Build version embedding       : OFF (not requested)
+BRITE Integration             : [31mOFF (Missing headers: "Brite.h" and missing libraries: "brite")[0m
+DES Metrics event collection  : OFF (not requested)
+DPDK NetDevice                : OFF (not requested)
+Emulation FdNetDevice         : [32mON[0m
+Examples                      : OFF (not requested)
+File descriptor NetDevice     : [32mON[0m
+GNU Scientific Library (GSL)  : [31mOFF (GSL was not found)[0m
+GtkConfigStore                : [32mON[0m
+LibXml2 support               : [32mON[0m
+MPI Support                   : OFF (not requested)
+ns-3 Click Integration        : [31mOFF (Missing headers: "simclick.h" and missing libraries: "nsclick click")[0m
+ns-3 OpenFlow Integration     : [31mOFF (Missing headers: "openflow.h" and missing libraries: "openflow")[0m
+Netmap emulation FdNetDevice  : [31mOFF (missing dependency)[0m
+PyViz visualizer              : [31mOFF (Python Bindings are disabled)[0m
+Python Bindings               : OFF (not requested)
+SQLite support                : [32mON[0m
+Eigen3 support                : [31mOFF (Eigen was not found)[0m
+Tap Bridge                    : [32mON[0m
+Tap FdNetDevice               : [32mON[0m
+Tests                         : OFF (not requested)
+
+
+Modules configured to be built:
+antenna                   aodv                      applications              
+bridge                    buildings                 config-store              
+core                      csma                      csma-layout               
+dsdv                      dsr                       energy                    
+fd-net-device             flow-monitor              internet                  
+internet-apps             lr-wpan                   lte                       
+mesh                      mobility                  netanim                   
+network                   nix-vector-routing        olsr                      
+point-to-point            point-to-point-layout     propagation               
+sixlowpan                 spectrum                  stats                     
+tap-bridge                topology-read             traffic-control           
+uan                       virtual-net-device        wifi                      
+wimax                     
+
+Modules that cannot be built:
+brite                     click                     mpi                       
+openflow                  test                      visualizer                
+
+
+
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/omar/ns-allinone-3.42/ns-3.42/cmake-cache
+Consolidate compiler generated dependencies of target stdlib_pch-default
+Consolidate compiler generated dependencies of target libcore-obj
+Consolidate compiler generated dependencies of target libstats-obj
+Consolidate compiler generated dependencies of target libnetwork-obj
+Consolidate compiler generated dependencies of target libtraffic-control-obj
+Consolidate compiler generated dependencies of target libantenna-obj
+Consolidate compiler generated dependencies of target libbridge-obj
+Consolidate compiler generated dependencies of target libinternet-obj
+Consolidate compiler generated dependencies of target libmobility-obj
+Consolidate compiler generated dependencies of target libpropagation-obj
+Consolidate compiler generated dependencies of target libwimax-obj
+Consolidate compiler generated dependencies of target stdlib_pch_exec
+Consolidate compiler generated dependencies of target libenergy-obj
+Consolidate compiler generated dependencies of target libspectrum-obj
+Consolidate compiler generated dependencies of target libwifi-obj
+Consolidate compiler generated dependencies of target libapplications-obj
+Consolidate compiler generated dependencies of target libinternet-apps-obj
+Consolidate compiler generated dependencies of target libaodv-obj
+Consolidate compiler generated dependencies of target libbuildings-obj
+Consolidate compiler generated dependencies of target libconfig-store-obj
+Consolidate compiler generated dependencies of target libcsma-obj
+Consolidate compiler generated dependencies of target libpoint-to-point-obj
+Consolidate compiler generated dependencies of target libcsma-layout-obj
+Consolidate compiler generated dependencies of target libmesh-obj
+Consolidate compiler generated dependencies of target libdsdv-obj
+Consolidate compiler generated dependencies of target libdsr-obj
+Consolidate compiler generated dependencies of target raw-sock-creator
+Consolidate compiler generated dependencies of target tap-device-creator
+Consolidate compiler generated dependencies of target libfd-net-device-obj
+Consolidate compiler generated dependencies of target libflow-monitor-obj
+Consolidate compiler generated dependencies of target liblr-wpan-obj
+Consolidate compiler generated dependencies of target libvirtual-net-device-obj
+Consolidate compiler generated dependencies of target liblte-obj
+Consolidate compiler generated dependencies of target libuan-obj
+Consolidate compiler generated dependencies of target libnetanim-obj
+Consolidate compiler generated dependencies of target libnix-vector-routing-obj
+Consolidate compiler generated dependencies of target libolsr-obj
+Consolidate compiler generated dependencies of target libpoint-to-point-layout-obj
+Consolidate compiler generated dependencies of target libsixlowpan-obj
+Consolidate compiler generated dependencies of target libtap-bridge-obj
+Consolidate compiler generated dependencies of target libtopology-read-obj
+[  1%] Building CXX object scratch/CMakeFiles/scratch_lan-ping.dir/lan-ping.cc.o
+[  1%] Linking CXX executable ../../build/scratch/ns3.42-lan-ping-default
++1.000000000s 0 m_seq=0
++1.014198400s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 0 TTL = 64
++1.800000000s 0 m_seq=1
++1.800080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 1 TTL = 64
++2.600000000s 0 m_seq=2
++2.600080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 2 TTL = 64
++3.400000000s 0 m_seq=3
++3.400080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 3 TTL = 64
++4.200000000s 0 m_seq=4
++4.200080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 4 TTL = 64
++5.000000000s 0 m_seq=5
++5.000080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 5 TTL = 64
++5.800000000s 0 m_seq=6
++5.800080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 6 TTL = 64
++6.600000000s 0 m_seq=7
++6.600080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 7 TTL = 64
++7.400000000s 0 m_seq=8
++7.400080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 8 TTL = 64
++8.200000000s 0 m_seq=9
++8.200080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 9 TTL = 64
++9.000000000s 0 m_seq=10
++9.000080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 10 TTL = 64
++9.800000000s 0 m_seq=11
++9.800080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 11 TTL = 64
++10.600000000s 0 m_seq=12
++10.600080200s 0 Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 12 TTL = 64
+PING 10.44.7.20 - 72 bytes of data; 100 bytes including ICMP and IPv4 headers.
+80 bytes from 10.44.7.20: icmp_seq=0 ttl=64 time=14.198 ms
+80 bytes from 10.44.7.20: icmp_seq=1 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=2 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=3 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=4 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=5 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=6 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=7 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=8 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=9 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=10 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=11 ttl=64 time=0.08 ms
+80 bytes from 10.44.7.20: icmp_seq=12 ttl=64 time=0.08 ms
+
+--- 10.44.7.20 ping statistics ---
+13 packets transmitted, 13 received, 0% packet loss, time 10000ms
+rtt min/avg/max/mdev = 0/1.077/14/3.883 ms
