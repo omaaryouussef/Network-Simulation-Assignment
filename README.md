@@ -22,5 +22,9 @@ Run commands:
     ./ns3 run "scratch/part3_olsr --fail1=24" 2>&1 | tee olsr-fail24.txt
 
 # Part C: OSPF-like Dynamic Routing with Link Failure
-    
+
+Run commands:
+
+    ./ns3 run "scratch/q4_ospf_failure" 2>&1 | tee q4-metric2.txt
+    ./ns3 run "scratch/q4_ospf_failure --fastMetric=8 --stopTime=150" 2>&1 | tee q4-metric8.txt
 
