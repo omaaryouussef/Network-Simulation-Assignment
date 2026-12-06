@@ -1,0 +1,107 @@
+[  1%] Building CXX object scratch/CMakeFiles/scratch_finalquestion.dir/finalquestion.cc.o
+[  1%] Linking CXX executable ../../build/scratch/ns3.42-finalquestion-default
+=== Part (d): UDP echo, payload 3000 bytes, MTU LAN 4000 / Core 1 1400 / Core 2 900 ===
+
+=== Routing tables at t=1.5 s ===
+Node: 0, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.1.0       0.0.0.0         255.255.255.0   U     0      -      -   1
+0.0.0.0         10.66.1.1       0.0.0.0         UGS   0      -      -   1
+
+Node: 1, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.1.0       0.0.0.0         255.255.255.0   U     0      -      -   1
+10.66.12.0      0.0.0.0         255.255.255.252 U     0      -      -   2
+10.66.3.0       10.66.12.2      255.255.255.0   UGS   0      -      -   2
+
+Node: 2, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.12.0      0.0.0.0         255.255.255.252 U     0      -      -   1
+10.66.23.0      0.0.0.0         255.255.255.252 U     0      -      -   2
+10.66.1.0       10.66.12.1      255.255.255.0   UGS   0      -      -   1
+10.66.3.0       10.66.23.2      255.255.255.0   UGS   0      -      -   2
+
+Node: 3, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.23.0      0.0.0.0         255.255.255.252 U     0      -      -   1
+10.66.3.0       0.0.0.0         255.255.255.0   U     0      -      -   2
+10.66.1.0       10.66.23.1      255.255.255.0   UGS   0      -      -   1
+
+Node: 4, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.3.0       0.0.0.0         255.255.255.0   U     0      -      -   1
+0.0.0.0         10.66.3.1       0.0.0.0         UGS   0      -      -   1
+
+=== Packets (application log + per-link capture) ===
+At time +2s client sent 3000 bytes to 10.66.3.2 port 9
+  t=2.001000  LAN A  Host A  ARP request: who has 10.66.1.1? tell 10.66.1.2
+  t=2.001011  LAN A  R1      ARP reply  : 10.66.1.1 is at 00:00:00:00:00:01
+  t=2.001022  LAN A  Host A  IPv4 10.66.1.2 > 10.66.3.2  id=0  len=3028  offset=   0  MF=0
+  t=2.001510  Core 1 R1      IPv4 10.66.1.2 > 10.66.3.2  id=0  len=1396  offset=   0  MF=1
+  t=2.001734  Core 1 R1      IPv4 10.66.1.2 > 10.66.3.2  id=0  len=1396  offset=1376  MF=1
+  t=2.001734  Core 2 R2      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 900  offset=   0  MF=1
+  t=2.001878  Core 2 R2      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 516  offset= 880  MF=1
+  t=2.001957  Core 1 R1      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 276  offset=2752  MF=0
+  t=2.001961  Core 2 R2      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 900  offset=1376  MF=1
+  t=2.002105  Core 2 R2      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 516  offset=2256  MF=1
+  t=2.002188  Core 2 R2      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 276  offset=2752  MF=0
+  t=2.004878  LAN B  R3      ARP request: who has 10.66.3.2? tell 10.66.3.1
+  t=2.004889  LAN B  Host B  ARP reply  : 10.66.3.2 is at 00:00:00:00:00:07
+  t=2.004900  LAN B  R3      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 900  offset=   0  MF=1
+  t=2.004975  LAN B  R3      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 516  offset= 880  MF=1
+  t=2.005018  LAN B  R3      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 900  offset=1376  MF=1
+  t=2.005093  LAN B  R3      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 516  offset=2256  MF=1
+  t=2.005136  LAN B  R3      IPv4 10.66.1.2 > 10.66.3.2  id=0  len= 276  offset=2752  MF=0
+At time +2.00523s server received 3000 bytes from 10.66.1.2 port 49153
+At time +2.00523s server sent 3000 bytes to 10.66.1.2 port 49153
+  t=2.011233  LAN B  Host B  ARP request: who has 10.66.3.1? tell 10.66.3.2
+  t=2.011245  LAN B  R3      ARP reply  : 10.66.3.1 is at 00:00:00:00:00:05
+  t=2.011256  LAN B  Host B  IPv4 10.66.3.2 > 10.66.1.2  id=0  len=3028  offset=   0  MF=0
+  t=2.011743  Core 2 R3      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset=   0  MF=1
+  t=2.011888  Core 2 R3      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset= 880  MF=1
+  t=2.011888  Core 1 R2      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset=   0  MF=1
+  t=2.012032  Core 2 R3      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset=1760  MF=1
+  t=2.012032  Core 1 R2      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset= 880  MF=1
+  t=2.012176  Core 2 R3      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 388  offset=2640  MF=0
+  t=2.012176  Core 1 R2      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset=1760  MF=1
+  t=2.012321  Core 1 R2      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 388  offset=2640  MF=0
+  t=2.021032  LAN A  R1      ARP request: who has 10.66.1.2? tell 10.66.1.1
+  t=2.021043  LAN A  Host A  ARP reply  : 10.66.1.2 is at 00:00:00:00:00:03
+  t=2.021054  LAN A  R1      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset=   0  MF=1
+  t=2.021129  LAN A  R1      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset= 880  MF=1
+  t=2.021203  LAN A  R1      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 900  offset=1760  MF=1
+  t=2.021278  LAN A  R1      IPv4 10.66.3.2 > 10.66.1.2  id=0  len= 388  offset=2640  MF=0
+At time +2.02138s client received 3000 bytes from 10.66.3.2 port 9
+  (per-link capture shown for the first echo only; all 5 echoes are in the PCAP files)
+At time +3s client sent 3000 bytes to 10.66.3.2 port 9
+At time +3.0013s server received 3000 bytes from 10.66.1.2 port 49153
+At time +3.0013s server sent 3000 bytes to 10.66.1.2 port 49153
+At time +3.00254s client received 3000 bytes from 10.66.3.2 port 9
+At time +4s client sent 3000 bytes to 10.66.3.2 port 9
+At time +4.0013s server received 3000 bytes from 10.66.1.2 port 49153
+At time +4.0013s server sent 3000 bytes to 10.66.1.2 port 49153
+At time +4.00254s client received 3000 bytes from 10.66.3.2 port 9
+At time +5s client sent 3000 bytes to 10.66.3.2 port 9
+At time +5.0013s server received 3000 bytes from 10.66.1.2 port 49153
+At time +5.0013s server sent 3000 bytes to 10.66.1.2 port 49153
+At time +5.00254s client received 3000 bytes from 10.66.3.2 port 9
+At time +6s client sent 3000 bytes to 10.66.3.2 port 9
+At time +6.0013s server received 3000 bytes from 10.66.1.2 port 49153
+At time +6.0013s server sent 3000 bytes to 10.66.1.2 port 49153
+At time +6.00254s client received 3000 bytes from 10.66.3.2 port 9
+
+=== Result ===
+Host B received 5 datagrams of 3000 bytes -> complete payload
+Host A received 5 echo replies of 3000 bytes -> complete payload
+
+=== Generated traces ===
+  finalquestion-3000-1-LanA.pcap
+  finalquestion-3000-2-Core1.pcap
+  finalquestion-3000-3-Core2.pcap
+  finalquestion-3000-4-LanB.pcap
+  finalquestion-3000.tr
