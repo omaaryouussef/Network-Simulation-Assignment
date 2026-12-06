@@ -1,0 +1,233 @@
+-- Using default output directory /home/omar/ns-allinone-3.42/ns-3.42/build
+-- The version.cache file was found.
+-- [33mProceeding without cmake-format[0m
+-- find_external_library: SQLite3 was found.
+-- [33mdocs: doxygen documentation not enabled due to missing dependencies: doxygen dot dia[0m
+-- Failed to locate sphinx-build executable (missing: SPHINX_EXECUTABLE) 
+-- [33mdocs: sphinx documentation not enabled due to missing dependencies: Sphinx epstopdf pdflatex latexmk convert dvipng dia[0m
+-- Precompiled headers were enabled
+-- Processing src/antenna
+-- Standard library Bessel function has been found
+-- Processing src/aodv
+-- Processing src/applications
+-- Processing src/bridge
+-- Processing src/brite
+-- [33mSkipping src/brite[0m
+-- Processing src/buildings
+-- Processing src/click
+-- [33mSkipping src/click[0m
+-- Processing src/config-store
+-- Processing src/core
+-- Boost Units have been found.
+-- Processing src/csma
+-- Processing src/csma-layout
+-- Processing src/dsdv
+-- Processing src/dsr
+-- Processing src/energy
+-- Processing src/fd-net-device
+-- Checking for module 'libdpdk'
+--   No package 'libdpdk' found
+-- Processing src/flow-monitor
+-- Processing src/internet
+-- Processing src/internet-apps
+-- Processing src/lr-wpan
+-- Processing src/lte
+-- Processing src/mesh
+-- Processing src/mobility
+-- Processing src/netanim
+-- Processing src/network
+-- Processing src/nix-vector-routing
+-- Processing src/olsr
+-- Processing src/openflow
+-- [33mSkipping src/openflow[0m
+-- Processing src/point-to-point
+-- Processing src/point-to-point-layout
+-- Processing src/propagation
+-- Processing src/sixlowpan
+-- Processing src/spectrum
+-- Processing src/stats
+-- Processing src/tap-bridge
+-- Processing src/topology-read
+-- Processing src/traffic-control
+-- Processing src/uan
+-- Processing src/virtual-net-device
+-- Processing src/wifi
+-- Processing src/wimax
+-- ---- Summary of ns-3 settings:
+Build profile                 : default
+Build directory               : /home/omar/ns-allinone-3.42/ns-3.42/build
+Build with runtime asserts    : [32mON[0m
+Build with runtime logging    : [32mON[0m
+Build version embedding       : [32mON[0m
+BRITE Integration             : [31mOFF (Missing headers: "Brite.h" and missing libraries: "brite")[0m
+DES Metrics event collection  : OFF (not requested)
+DPDK NetDevice                : OFF (not requested)
+Emulation FdNetDevice         : [32mON[0m
+Examples                      : OFF (not requested)
+File descriptor NetDevice     : [32mON[0m
+GNU Scientific Library (GSL)  : [31mOFF (GSL was not found)[0m
+GtkConfigStore                : [32mON[0m
+LibXml2 support               : [32mON[0m
+MPI Support                   : OFF (not requested)
+ns-3 Click Integration        : [31mOFF (Missing headers: "simclick.h" and missing libraries: "nsclick click")[0m
+ns-3 OpenFlow Integration     : [31mOFF (Missing headers: "openflow.h" and missing libraries: "openflow")[0m
+Netmap emulation FdNetDevice  : [31mOFF (missing dependency)[0m
+PyViz visualizer              : [31mOFF (Python Bindings are disabled)[0m
+Python Bindings               : OFF (not requested)
+SQLite support                : [32mON[0m
+Eigen3 support                : [31mOFF (Eigen was not found)[0m
+Tap Bridge                    : [32mON[0m
+Tap FdNetDevice               : [32mON[0m
+Tests                         : OFF (not requested)
+
+
+Modules configured to be built:
+antenna                   aodv                      applications              
+bridge                    buildings                 config-store              
+core                      csma                      csma-layout               
+dsdv                      dsr                       energy                    
+fd-net-device             flow-monitor              internet                  
+internet-apps             lr-wpan                   lte                       
+mesh                      mobility                  netanim                   
+network                   nix-vector-routing        olsr                      
+point-to-point            point-to-point-layout     propagation               
+sixlowpan                 spectrum                  stats                     
+tap-bridge                topology-read             traffic-control           
+uan                       virtual-net-device        wifi                      
+wimax                     
+
+Modules that cannot be built:
+brite                     click                     mpi                       
+openflow                  test                      visualizer                
+
+
+
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/omar/ns-allinone-3.42/ns-3.42/cmake-cache
+Consolidate compiler generated dependencies of target stdlib_pch-default
+Consolidate compiler generated dependencies of target libcore-obj
+Consolidate compiler generated dependencies of target libstats-obj
+Consolidate compiler generated dependencies of target libnetwork-obj
+Consolidate compiler generated dependencies of target libtraffic-control-obj
+Consolidate compiler generated dependencies of target libantenna-obj
+Consolidate compiler generated dependencies of target libbridge-obj
+Consolidate compiler generated dependencies of target libinternet-obj
+Consolidate compiler generated dependencies of target libmobility-obj
+Consolidate compiler generated dependencies of target libpropagation-obj
+Consolidate compiler generated dependencies of target libwimax-obj
+Consolidate compiler generated dependencies of target stdlib_pch_exec
+Consolidate compiler generated dependencies of target libenergy-obj
+Consolidate compiler generated dependencies of target libspectrum-obj
+Consolidate compiler generated dependencies of target libwifi-obj
+Consolidate compiler generated dependencies of target libapplications-obj
+Consolidate compiler generated dependencies of target libinternet-apps-obj
+Consolidate compiler generated dependencies of target libaodv-obj
+Consolidate compiler generated dependencies of target libbuildings-obj
+Consolidate compiler generated dependencies of target libconfig-store-obj
+Consolidate compiler generated dependencies of target libcsma-obj
+Consolidate compiler generated dependencies of target libpoint-to-point-obj
+Consolidate compiler generated dependencies of target libcsma-layout-obj
+Consolidate compiler generated dependencies of target libmesh-obj
+Consolidate compiler generated dependencies of target libdsdv-obj
+Consolidate compiler generated dependencies of target libdsr-obj
+Consolidate compiler generated dependencies of target raw-sock-creator
+Consolidate compiler generated dependencies of target tap-device-creator
+Consolidate compiler generated dependencies of target libfd-net-device-obj
+Consolidate compiler generated dependencies of target libflow-monitor-obj
+Consolidate compiler generated dependencies of target liblr-wpan-obj
+Consolidate compiler generated dependencies of target libvirtual-net-device-obj
+Consolidate compiler generated dependencies of target liblte-obj
+Consolidate compiler generated dependencies of target libuan-obj
+Consolidate compiler generated dependencies of target libnetanim-obj
+Consolidate compiler generated dependencies of target libnix-vector-routing-obj
+Consolidate compiler generated dependencies of target libolsr-obj
+Consolidate compiler generated dependencies of target libpoint-to-point-layout-obj
+Consolidate compiler generated dependencies of target libsixlowpan-obj
+Consolidate compiler generated dependencies of target libtap-bridge-obj
+Consolidate compiler generated dependencies of target libtopology-read-obj
+[  0%] Building CXX object scratch/CMakeFiles/scratch_q4_ospf_failure.dir/q4_ospf_failure.cc.o
+[  0%] Linking CXX executable ../../build/scratch/ns3.42-q4_ospf_failure-default
+=== Part (c): Global Routing, 300 MiB, fast metric 2, slow metric 9, stop 115.000 s ===
+Core path costs: fast R1-R3-R5-R6-R7 = 4 x 2 = 8,  slow R1-R2-R4-R7 = 3 x 9 = 27  -> preferred: FAST path
+t=  2.000 s  received     1.819 MiB  last 2 s:   7.628 Mbps  path: fast R1-R3-R5-R6-R7
+t=  4.000 s  received     7.755 MiB  last 2 s:  24.900 Mbps  path: fast R1-R3-R5-R6-R7
+t=  6.000 s  received    13.695 MiB  last 2 s:  24.911 Mbps  path: fast R1-R3-R5-R6-R7
+t=  8.000 s  received    19.628 MiB  last 2 s:  24.888 Mbps  path: fast R1-R3-R5-R6-R7
+t= 10.000 s  received    25.568 MiB  last 2 s:  24.911 Mbps  path: fast R1-R3-R5-R6-R7
+t= 12.000 s  received    31.486 MiB  last 2 s:  24.825 Mbps  path: fast R1-R3-R5-R6-R7
+t= 14.000 s  received    37.433 MiB  last 2 s:  24.940 Mbps  path: fast R1-R3-R5-R6-R7
+t= 16.000 s  received    43.365 MiB  last 2 s:  24.882 Mbps  path: fast R1-R3-R5-R6-R7
+*** t=18.000 s: link R3<->R5 FAILED (interfaces down) -> Global Routing recomputed
+t= 18.000 s  received    49.315 MiB  last 2 s:  24.958 Mbps  path: fast R1-R3-R5-R6-R7
+t= 20.000 s  received    53.824 MiB  last 2 s:  18.911 Mbps  path: fast and slow
+t= 22.000 s  received    58.421 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 24.000 s  received    63.018 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 26.000 s  received    67.615 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 28.000 s  received    72.212 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 30.000 s  received    76.810 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 32.000 s  received    81.407 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 34.000 s  received    86.004 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 36.000 s  received    90.601 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 38.000 s  received    95.197 MiB  last 2 s:  19.276 Mbps  path: slow R1-R2-R4-R7
+t= 40.000 s  received    99.794 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 42.000 s  received   104.391 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+*** t=43.000 s: link R3<->R5 RESTORED (interfaces up) -> Global Routing recomputed
+t= 44.000 s  received   109.011 MiB  last 2 s:  19.380 Mbps  path: fast and slow
+t= 46.000 s  received   114.735 MiB  last 2 s:  24.008 Mbps  path: fast R1-R3-R5-R6-R7
+t= 48.000 s  received   120.677 MiB  last 2 s:  24.923 Mbps  path: fast R1-R3-R5-R6-R7
+t= 50.000 s  received   126.608 MiB  last 2 s:  24.877 Mbps  path: fast R1-R3-R5-R6-R7
+t= 52.000 s  received   132.574 MiB  last 2 s:  25.021 Mbps  path: fast R1-R3-R5-R6-R7
+t= 54.000 s  received   138.542 MiB  last 2 s:  25.033 Mbps  path: fast R1-R3-R5-R6-R7
+t= 56.000 s  received   144.486 MiB  last 2 s:  24.929 Mbps  path: fast R1-R3-R5-R6-R7
+t= 58.000 s  received   150.389 MiB  last 2 s:  24.761 Mbps  path: fast R1-R3-R5-R6-R7
+t= 60.000 s  received   156.317 MiB  last 2 s:  24.865 Mbps  path: fast R1-R3-R5-R6-R7
+t= 62.000 s  received   162.272 MiB  last 2 s:  24.975 Mbps  path: fast R1-R3-R5-R6-R7
+t= 64.000 s  received   168.204 MiB  last 2 s:  24.882 Mbps  path: fast R1-R3-R5-R6-R7
+t= 66.000 s  received   174.151 MiB  last 2 s:  24.940 Mbps  path: fast R1-R3-R5-R6-R7
+t= 68.000 s  received   180.100 MiB  last 2 s:  24.952 Mbps  path: fast R1-R3-R5-R6-R7
+t= 70.000 s  received   186.036 MiB  last 2 s:  24.900 Mbps  path: fast R1-R3-R5-R6-R7
+t= 72.000 s  received   192.014 MiB  last 2 s:  25.074 Mbps  path: fast R1-R3-R5-R6-R7
+t= 74.000 s  received   197.963 MiB  last 2 s:  24.952 Mbps  path: fast R1-R3-R5-R6-R7
+t= 76.000 s  received   203.896 MiB  last 2 s:  24.882 Mbps  path: fast R1-R3-R5-R6-R7
+t= 78.000 s  received   209.847 MiB  last 2 s:  24.964 Mbps  path: fast R1-R3-R5-R6-R7
+t= 80.000 s  received   215.772 MiB  last 2 s:  24.848 Mbps  path: fast R1-R3-R5-R6-R7
+t= 82.000 s  received   221.715 MiB  last 2 s:  24.929 Mbps  path: fast R1-R3-R5-R6-R7
+t= 84.000 s  received   227.656 MiB  last 2 s:  24.917 Mbps  path: fast R1-R3-R5-R6-R7
+t= 86.000 s  received   233.608 MiB  last 2 s:  24.964 Mbps  path: fast R1-R3-R5-R6-R7
+t= 88.000 s  received   239.546 MiB  last 2 s:  24.906 Mbps  path: fast R1-R3-R5-R6-R7
+t= 90.000 s  received   245.529 MiB  last 2 s:  25.097 Mbps  path: fast R1-R3-R5-R6-R7
+t= 92.000 s  received   251.513 MiB  last 2 s:  25.097 Mbps  path: fast R1-R3-R5-R6-R7
+t= 94.000 s  received   257.489 MiB  last 2 s:  25.068 Mbps  path: fast R1-R3-R5-R6-R7
+t= 96.000 s  received   263.471 MiB  last 2 s:  25.091 Mbps  path: fast R1-R3-R5-R6-R7
+t= 98.000 s  received   269.456 MiB  last 2 s:  25.103 Mbps  path: fast R1-R3-R5-R6-R7
+t=100.000 s  received   275.440 MiB  last 2 s:  25.097 Mbps  path: fast R1-R3-R5-R6-R7
+t=102.000 s  received   281.432 MiB  last 2 s:  25.131 Mbps  path: fast R1-R3-R5-R6-R7
+t=104.000 s  received   287.415 MiB  last 2 s:  25.097 Mbps  path: fast R1-R3-R5-R6-R7
+t=106.000 s  received   293.396 MiB  last 2 s:  25.085 Mbps  path: fast R1-R3-R5-R6-R7
+t=108.000 s  received   299.378 MiB  last 2 s:  25.091 Mbps  path: fast R1-R3-R5-R6-R7
+*** t=108.208 s: transfer COMPLETE (314572800 bytes received)
+t=110.000 s  received   300.000 MiB  last 2 s:   2.609 Mbps  path: fast R1-R3-R5-R6-R7
+(progress printing stops: file fully delivered)
+
+final BytesReceived = 314572800 (300.000 MiB) -> full file received
+
+--- FlowMonitor summary ---
+Flow 1: 10.54.1.2:49153 -> 10.54.7.2:5000  (TCP data, A->B)
+  Tx packets / bytes  : 217358 / 326031804
+  Rx packets / bytes  : 217350 / 326019804
+  Lost packets        : 8 (0.004 %)
+  Avg end-to-end delay: 24.646 ms
+  Throughput          : 24.364 Mbps (over 107.048 s)
+Flow 2: 10.54.7.2:5000 -> 10.54.1.2:49153  (TCP ACKs, B->A)
+  Tx packets / bytes  : 108815 / 5659840
+  Rx packets / bytes  : 108810 / 5659580
+  Lost packets        : 5 (0.005 %)
+  Avg end-to-end delay: 19.240 ms
+  Throughput          : 0.423 Mbps (over 106.992 s)
+
+--- Final summary (TCP data flow A->B) ---
+Throughput : 24.364 Mbps
+Avg delay  : 24.646 ms
+Packet loss: 0.004 %
+(routing tables at 14, 25, 55 s written to q4-routes-fastMetric2.txt)

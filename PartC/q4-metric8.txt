@@ -1,0 +1,95 @@
+Consolidate compiler generated dependencies of target scratch_q4_ospf_failure
+=== Part (c): Global Routing, 300 MiB, fast metric 8, slow metric 9, stop 150.000 s ===
+Core path costs: fast R1-R3-R5-R6-R7 = 4 x 8 = 32,  slow R1-R2-R4-R7 = 3 x 9 = 27  -> preferred: SLOW path
+t=  2.000 s  received     1.552 MiB  last 2 s:   6.510 Mbps  path: slow R1-R2-R4-R7
+t=  4.000 s  received     6.148 MiB  last 2 s:  19.276 Mbps  path: slow R1-R2-R4-R7
+t=  6.000 s  received    10.745 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=  8.000 s  received    15.342 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 10.000 s  received    19.939 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 12.000 s  received    24.536 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 14.000 s  received    29.133 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 16.000 s  received    33.730 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+*** t=18.000 s: link R3<->R5 FAILED (interfaces down) -> Global Routing recomputed
+t= 18.000 s  received    38.327 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 20.000 s  received    42.925 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 22.000 s  received    47.522 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 24.000 s  received    52.117 MiB  last 2 s:  19.276 Mbps  path: slow R1-R2-R4-R7
+t= 26.000 s  received    56.714 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 28.000 s  received    61.311 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 30.000 s  received    65.909 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 32.000 s  received    70.506 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 34.000 s  received    75.103 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 36.000 s  received    79.700 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 38.000 s  received    84.297 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 40.000 s  received    88.894 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 42.000 s  received    93.490 MiB  last 2 s:  19.276 Mbps  path: slow R1-R2-R4-R7
+*** t=43.000 s: link R3<->R5 RESTORED (interfaces up) -> Global Routing recomputed
+t= 44.000 s  received    98.087 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 46.000 s  received   102.684 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 48.000 s  received   107.281 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 50.000 s  received   111.878 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 52.000 s  received   116.475 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 54.000 s  received   121.072 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 56.000 s  received   125.669 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 58.000 s  received   130.266 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 60.000 s  received   134.863 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 62.000 s  received   139.459 MiB  last 2 s:  19.276 Mbps  path: slow R1-R2-R4-R7
+t= 64.000 s  received   144.056 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 66.000 s  received   148.653 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 68.000 s  received   153.250 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 70.000 s  received   157.847 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 72.000 s  received   162.445 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 74.000 s  received   167.042 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 76.000 s  received   171.639 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 78.000 s  received   176.236 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 80.000 s  received   180.832 MiB  last 2 s:  19.276 Mbps  path: slow R1-R2-R4-R7
+t= 82.000 s  received   185.429 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 84.000 s  received   190.026 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 86.000 s  received   194.623 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 88.000 s  received   199.220 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 90.000 s  received   203.817 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 92.000 s  received   208.414 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 94.000 s  received   213.011 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 96.000 s  received   217.608 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t= 98.000 s  received   222.205 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=100.000 s  received   226.801 MiB  last 2 s:  19.276 Mbps  path: slow R1-R2-R4-R7
+t=102.000 s  received   231.398 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=104.000 s  received   235.995 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=106.000 s  received   240.592 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=108.000 s  received   245.189 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=110.000 s  received   249.786 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=112.000 s  received   254.383 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=114.000 s  received   258.981 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=116.000 s  received   263.578 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=118.000 s  received   268.173 MiB  last 2 s:  19.276 Mbps  path: slow R1-R2-R4-R7
+t=120.000 s  received   272.770 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=122.000 s  received   277.368 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=124.000 s  received   281.965 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=126.000 s  received   286.562 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=128.000 s  received   291.159 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+t=130.000 s  received   295.756 MiB  last 2 s:  19.282 Mbps  path: slow R1-R2-R4-R7
+*** t=131.846 s: transfer COMPLETE (314572800 bytes received)
+t=132.000 s  received   300.000 MiB  last 2 s:  17.801 Mbps  path: slow R1-R2-R4-R7
+(progress printing stops: file fully delivered)
+
+final BytesReceived = 314572800 (300.000 MiB) -> full file received
+
+--- FlowMonitor summary ---
+Flow 1: 10.54.1.2:49153 -> 10.54.7.2:5000  (TCP data, A->B)
+  Tx packets / bytes  : 217250 / 325869804
+  Rx packets / bytes  : 217250 / 325869804
+  Lost packets        : 0 (0.000 %)
+  Avg end-to-end delay: 38.674 ms
+  Throughput          : 19.950 Mbps (over 130.676 s)
+Flow 2: 10.54.7.2:5000 -> 10.54.1.2:49153  (TCP ACKs, B->A)
+  Tx packets / bytes  : 108626 / 5648556
+  Rx packets / bytes  : 108626 / 5648556
+  Lost packets        : 0 (0.000 %)
+  Avg end-to-end delay: 15.088 ms
+  Throughput          : 0.346 Mbps (over 130.630 s)
+
+--- Final summary (TCP data flow A->B) ---
+Throughput : 19.950 Mbps
+Avg delay  : 38.674 ms
+Packet loss: 0.000 %
+(routing tables at 14, 25, 55 s written to q4-routes-fastMetric8.txt)
