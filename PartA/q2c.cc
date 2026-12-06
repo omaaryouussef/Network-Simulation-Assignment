@@ -14,7 +14,6 @@ using namespace ns3;
 
 NS_LOG_COMPONENT_DEFINE("Q2c");
 
-// ---------------------------------------------------------------------------
 // Packets/bytes sent in each direction of every router-to-router link
 // (used as evidence of the forward and return paths)
 struct LinkCounter
@@ -33,7 +32,6 @@ LinkTx(uint32_t index, Ptr<const Packet> p)
     g_links[index].bytes += p->GetSize();
 }
 
-// ---------------------------------------------------------------------------
 // Returns the interface of 'node' that is on the same subnet as 'nextHop'
 static uint32_t
 InterfaceTowards(Ptr<Node> node, Ipv4Address nextHop)
@@ -72,7 +70,6 @@ SetDefault(Ptr<Node> node, const char* nextHop)
     rt->SetDefaultRoute(Ipv4Address(nextHop), InterfaceTowards(node, Ipv4Address(nextHop)));
 }
 
-// ---------------------------------------------------------------------------
 int
 main(int argc, char* argv[])
 {
@@ -89,7 +86,7 @@ main(int argc, char* argv[])
     // (ns-3 default is 536 bytes)
     Config::SetDefault("ns3::TcpSocket::SegmentSize", UintegerValue(1448));
 
-    // ---------------- Nodes ----------------
+    // Nodes
     Ptr<Node> hostA = CreateObject<Node>(); // node 0
     NodeContainer routers;
     routers.Create(6);                      // nodes 1..6 = R1..R6
@@ -99,7 +96,7 @@ main(int argc, char* argv[])
 
     auto R = [&](uint32_t i) { return routers.Get(i - 1); };
 
-    // ---------------- LANs (CSMA + BridgeHelper switch) ----------------
+    // LANs (CSMA + BridgeHelper switch)
     CsmaHelper csma;
     csma.SetChannelAttribute("DataRate", DataRateValue(DataRate("80Mbps")));
     csma.SetChannelAttribute("Delay", TimeValue(MicroSeconds(8)));
@@ -122,7 +119,7 @@ main(int argc, char* argv[])
     NetDeviceContainer lanA = buildLan(R(1), hostA, switches.Get(0));
     NetDeviceContainer lanB = buildLan(R(6), hostB, switches.Get(1));
 
-    // ---------------- Core point-to-point links ----------------
+    // Core point-to-point links
     PointToPointHelper p2p;
     p2p.SetDeviceAttribute("DataRate", DataRateValue(DataRate("30Mbps")));
     p2p.SetChannelAttribute("Delay", TimeValue(MilliSeconds(4)));
@@ -136,7 +133,7 @@ main(int argc, char* argv[])
         coreDevs.push_back(p2p.Install(R(a), R(b))); // device 0 = lower-numbered router
     }
 
-    // ---------------- Internet stack (static routing only) ----------------
+    // Internet stack (static routing only)
     Ipv4StaticRoutingHelper staticRouting;
     InternetStackHelper stack;
     stack.SetRoutingHelper(staticRouting);
@@ -144,7 +141,7 @@ main(int argc, char* argv[])
     stack.Install(routers);
     stack.Install(hostB);
 
-    // ---------------- IPv4 addresses ----------------
+    // IPv4 addresses
     Ipv4AddressHelper address;
     address.SetBase("10.22.1.0", "255.255.255.0");
     address.Assign(lanA); // R1 = .1, Host A = .2
@@ -159,7 +156,7 @@ main(int argc, char* argv[])
         address.Assign(coreDevs[k]); // lower-numbered router = .1, other = .2
     }
 
-    // ---------------- Static routes ----------------
+    // Static routes
     SetDefault(hostA, "10.22.1.1");             // Host A: default -> R1
     AddRoute(R(1), "10.22.6.0", "10.22.13.2");  // R1: LAN B via R3
     AddRoute(R(2), "10.22.1.0", "10.22.12.1");  // R2: LAN A via R1
@@ -176,7 +173,7 @@ main(int argc, char* argv[])
     Ptr<OutputStreamWrapper> routes = Create<OutputStreamWrapper>("q2c-routes.txt", std::ios::out);
     Ipv4RoutingHelper::PrintRoutingTableAllAt(Seconds(1.0), routes);
 
-    // ---------------- Applications ----------------
+    // Applications
     const uint16_t port = 5000;
     Ipv4Address hostBAddr = lanBIf.GetAddress(1);
 
@@ -193,7 +190,7 @@ main(int argc, char* argv[])
     srcApp.Start(Seconds(1.2));
     srcApp.Stop(Seconds(stopTime));
 
-    // ---------------- Path evidence: per-direction counters on core links ----------------
+    // Path evidence: per-direction counters on core links
     for (size_t k = 0; k < coreLinks.size(); ++k)
     {
         const auto& [a, b] = coreLinks[k];
@@ -208,14 +205,14 @@ main(int argc, char* argv[])
         }
     }
 
-    // ---------------- FlowMonitor ----------------
+    // FlowMonitor
     FlowMonitorHelper flowHelper;
     Ptr<FlowMonitor> monitor = flowHelper.InstallAll();
 
     Simulator::Stop(Seconds(stopTime));
     Simulator::Run();
 
-    // ---------------- Results ----------------
+    // Results
     uint64_t rx = DynamicCast<PacketSink>(sinkApp.Get(0))->GetTotalRx();
 
     std::cout << std::fixed << std::setprecision(3);
