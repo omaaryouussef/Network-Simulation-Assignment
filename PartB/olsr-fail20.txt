@@ -1,0 +1,230 @@
+-- Using default output directory /home/omar/ns-allinone-3.42/ns-3.42/build
+-- The version.cache file was found.
+-- [33mProceeding without cmake-format[0m
+-- find_external_library: SQLite3 was found.
+-- [33mdocs: doxygen documentation not enabled due to missing dependencies: doxygen dot dia[0m
+-- Failed to locate sphinx-build executable (missing: SPHINX_EXECUTABLE) 
+-- [33mdocs: sphinx documentation not enabled due to missing dependencies: Sphinx epstopdf pdflatex latexmk convert dvipng dia[0m
+-- Precompiled headers were enabled
+-- Processing src/antenna
+-- Standard library Bessel function has been found
+-- Processing src/aodv
+-- Processing src/applications
+-- Processing src/bridge
+-- Processing src/brite
+-- [33mSkipping src/brite[0m
+-- Processing src/buildings
+-- Processing src/click
+-- [33mSkipping src/click[0m
+-- Processing src/config-store
+-- Processing src/core
+-- Boost Units have been found.
+-- Processing src/csma
+-- Processing src/csma-layout
+-- Processing src/dsdv
+-- Processing src/dsr
+-- Processing src/energy
+-- Processing src/fd-net-device
+-- Checking for module 'libdpdk'
+--   No package 'libdpdk' found
+-- Processing src/flow-monitor
+-- Processing src/internet
+-- Processing src/internet-apps
+-- Processing src/lr-wpan
+-- Processing src/lte
+-- Processing src/mesh
+-- Processing src/mobility
+-- Processing src/netanim
+-- Processing src/network
+-- Processing src/nix-vector-routing
+-- Processing src/olsr
+-- Processing src/openflow
+-- [33mSkipping src/openflow[0m
+-- Processing src/point-to-point
+-- Processing src/point-to-point-layout
+-- Processing src/propagation
+-- Processing src/sixlowpan
+-- Processing src/spectrum
+-- Processing src/stats
+-- Processing src/tap-bridge
+-- Processing src/topology-read
+-- Processing src/traffic-control
+-- Processing src/uan
+-- Processing src/virtual-net-device
+-- Processing src/wifi
+-- Processing src/wimax
+-- ---- Summary of ns-3 settings:
+Build profile                 : default
+Build directory               : /home/omar/ns-allinone-3.42/ns-3.42/build
+Build with runtime asserts    : [32mON[0m
+Build with runtime logging    : [32mON[0m
+Build version embedding       : [32mON[0m
+BRITE Integration             : [31mOFF (Missing headers: "Brite.h" and missing libraries: "brite")[0m
+DES Metrics event collection  : OFF (not requested)
+DPDK NetDevice                : OFF (not requested)
+Emulation FdNetDevice         : [32mON[0m
+Examples                      : OFF (not requested)
+File descriptor NetDevice     : [32mON[0m
+GNU Scientific Library (GSL)  : [31mOFF (GSL was not found)[0m
+GtkConfigStore                : [32mON[0m
+LibXml2 support               : [32mON[0m
+MPI Support                   : OFF (not requested)
+ns-3 Click Integration        : [31mOFF (Missing headers: "simclick.h" and missing libraries: "nsclick click")[0m
+ns-3 OpenFlow Integration     : [31mOFF (Missing headers: "openflow.h" and missing libraries: "openflow")[0m
+Netmap emulation FdNetDevice  : [31mOFF (missing dependency)[0m
+PyViz visualizer              : [31mOFF (Python Bindings are disabled)[0m
+Python Bindings               : OFF (not requested)
+SQLite support                : [32mON[0m
+Eigen3 support                : [31mOFF (Eigen was not found)[0m
+Tap Bridge                    : [32mON[0m
+Tap FdNetDevice               : [32mON[0m
+Tests                         : OFF (not requested)
+
+
+Modules configured to be built:
+antenna                   aodv                      applications              
+bridge                    buildings                 config-store              
+core                      csma                      csma-layout               
+dsdv                      dsr                       energy                    
+fd-net-device             flow-monitor              internet                  
+internet-apps             lr-wpan                   lte                       
+mesh                      mobility                  netanim                   
+network                   nix-vector-routing        olsr                      
+point-to-point            point-to-point-layout     propagation               
+sixlowpan                 spectrum                  stats                     
+tap-bridge                topology-read             traffic-control           
+uan                       virtual-net-device        wifi                      
+wimax                     
+
+Modules that cannot be built:
+brite                     click                     mpi                       
+openflow                  test                      visualizer                
+
+
+
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/omar/ns-allinone-3.42/ns-3.42/cmake-cache
+Consolidate compiler generated dependencies of target stdlib_pch-default
+Consolidate compiler generated dependencies of target libcore-obj
+Consolidate compiler generated dependencies of target libstats-obj
+Consolidate compiler generated dependencies of target libnetwork-obj
+Consolidate compiler generated dependencies of target libtraffic-control-obj
+Consolidate compiler generated dependencies of target libantenna-obj
+Consolidate compiler generated dependencies of target libbridge-obj
+Consolidate compiler generated dependencies of target libinternet-obj
+Consolidate compiler generated dependencies of target libmobility-obj
+Consolidate compiler generated dependencies of target libpropagation-obj
+Consolidate compiler generated dependencies of target libwimax-obj
+Consolidate compiler generated dependencies of target stdlib_pch_exec
+Consolidate compiler generated dependencies of target libenergy-obj
+Consolidate compiler generated dependencies of target libspectrum-obj
+Consolidate compiler generated dependencies of target libwifi-obj
+Consolidate compiler generated dependencies of target libapplications-obj
+Consolidate compiler generated dependencies of target libinternet-apps-obj
+Consolidate compiler generated dependencies of target libaodv-obj
+Consolidate compiler generated dependencies of target libbuildings-obj
+Consolidate compiler generated dependencies of target libconfig-store-obj
+Consolidate compiler generated dependencies of target libcsma-obj
+Consolidate compiler generated dependencies of target libpoint-to-point-obj
+Consolidate compiler generated dependencies of target libcsma-layout-obj
+Consolidate compiler generated dependencies of target libmesh-obj
+Consolidate compiler generated dependencies of target libdsdv-obj
+Consolidate compiler generated dependencies of target libdsr-obj
+Consolidate compiler generated dependencies of target raw-sock-creator
+Consolidate compiler generated dependencies of target tap-device-creator
+Consolidate compiler generated dependencies of target libfd-net-device-obj
+Consolidate compiler generated dependencies of target libflow-monitor-obj
+Consolidate compiler generated dependencies of target liblr-wpan-obj
+Consolidate compiler generated dependencies of target libvirtual-net-device-obj
+Consolidate compiler generated dependencies of target liblte-obj
+Consolidate compiler generated dependencies of target libuan-obj
+Consolidate compiler generated dependencies of target libnetanim-obj
+Consolidate compiler generated dependencies of target libnix-vector-routing-obj
+Consolidate compiler generated dependencies of target libolsr-obj
+Consolidate compiler generated dependencies of target libpoint-to-point-layout-obj
+Consolidate compiler generated dependencies of target libsixlowpan-obj
+Consolidate compiler generated dependencies of target libtap-bridge-obj
+Consolidate compiler generated dependencies of target libtopology-read-obj
+[  1%] Building CXX object scratch/CMakeFiles/scratch_part3_olsr.dir/part3_olsr.cc.o
+[  1%] Linking CXX executable ../../build/scratch/ns3.42-part3_olsr-default
+=== Part (b): OLSR, 180 MiB transfer, failures at 20.000 s and 50.000 s ===
+t=2.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=4.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=6.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=8.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=10.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=12.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=14.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=16.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=18.000 s  received     3.958 MiB  last 2 s:  16.600 Mbps  path: R1-R2-R4
+*** t=20.000 s: link R2<->R4 FAILED (all packets dropped in both directions)
+t=20.000 s  received     8.555 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=22.000 s  received     8.556 MiB  last 2 s:   0.006 Mbps  path: -
+t=24.000 s  received     8.556 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=26.000 s  received     8.556 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=28.000 s  received     9.208 MiB  last 2 s:   2.734 Mbps  path: R1-R3-R5-R4
+t=30.000 s  received    12.548 MiB  last 2 s:  14.011 Mbps  path: R1-R3-R5-R4
+*** t=32.000 s: link R2<->R4 RESTORED
+t=32.000 s  received    17.146 MiB  last 2 s:  19.282 Mbps  path: R1-R3-R5-R4
+t=34.000 s  received    21.743 MiB  last 2 s:  19.282 Mbps  path: R1-R3-R5-R4
+t=36.000 s  received    26.338 MiB  last 2 s:  19.276 Mbps  path: R1-R3-R5-R4
+t=38.000 s  received    30.940 MiB  last 2 s:  19.299 Mbps  path: R1-R2-R4 and R1-R3-R5-R4
+t=40.000 s  received    35.537 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=42.000 s  received    40.132 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=44.000 s  received    44.729 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=46.000 s  received    49.326 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=48.000 s  received    53.922 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+*** t=50.000 s: link R1<->R2 FAILED (all packets dropped in both directions)
+t=50.000 s  received    58.519 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=52.000 s  received    58.533 MiB  last 2 s:   0.058 Mbps  path: R1-R2-R4
+t=54.000 s  received    58.533 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=56.000 s  received    58.533 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=58.000 s  received    59.914 MiB  last 2 s:   5.792 Mbps  path: R1-R3-R5-R4
+t=60.000 s  received    64.304 MiB  last 2 s:  18.413 Mbps  path: R1-R3-R5-R4
+*** t=62.000 s: link R1<->R2 RESTORED
+t=62.000 s  received    68.901 MiB  last 2 s:  19.282 Mbps  path: R1-R3-R5-R4
+t=64.000 s  received    73.498 MiB  last 2 s:  19.282 Mbps  path: R1-R3-R5-R4
+t=66.000 s  received    78.095 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4 and R1-R3-R5-R4
+t=68.000 s  received    82.691 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=70.000 s  received    87.288 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=72.000 s  received    91.885 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=74.000 s  received    96.482 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=76.000 s  received   101.078 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=78.000 s  received   105.675 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=80.000 s  received   110.272 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=82.000 s  received   114.869 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=84.000 s  received   119.466 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=86.000 s  received   124.062 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=88.000 s  received   128.659 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=90.000 s  received   133.256 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=92.000 s  received   137.853 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=94.000 s  received   142.449 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=96.000 s  received   147.046 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=98.000 s  received   151.643 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=100.000 s  received   156.240 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=102.000 s  received   160.836 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=104.000 s  received   165.433 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=106.000 s  received   170.030 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=108.000 s  received   174.627 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=110.000 s  received   179.224 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+*** t=110.338 s: transfer COMPLETE (188743680 bytes received)
+t=112.000 s  received   180.000 MiB  last 2 s:   3.254 Mbps  path: R1-R2-R4
+(progress printing stops: file fully delivered)
+
+BytesReceived = 188743680 (180.000 MiB) -> full file received
+
+--- FlowMonitor summary (TCP flows) ---
+Flow 1: 10.33.1.2:49153 -> 10.33.4.2:5000  (TCP data, A->B)
+  Tx packets / bytes  : 130599 / 195888160
+  Rx packets / bytes  : 130447 / 195665936
+  Lost packets        : 152
+  Avg end-to-end delay: 40.792 ms
+  Throughput          : 14.340 Mbps (over 109.158 s)
+Flow 2: 10.33.4.2:5000 -> 10.33.1.2:49153  (TCP ACKs, B->A)
+  Tx packets / bytes  : 65363 / 3400400
+  Rx packets / bytes  : 65344 / 3399412
+  Lost packets        : 19
+  Avg end-to-end delay: 11.059 ms
+  Throughput          : 0.289 Mbps (over 94.129 s)
+(OLSR routing tables at 16, 28, 40, 58, 74 s written to part3_olsr-routes-fail20s.txt)

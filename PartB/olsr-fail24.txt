@@ -1,0 +1,81 @@
+Consolidate compiler generated dependencies of target scratch_part3_olsr
+=== Part (b): OLSR, 180 MiB transfer, failures at 24.000 s and 50.000 s ===
+t=2.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=4.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=6.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=8.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=10.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=12.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=14.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=16.000 s  received     0.000 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=18.000 s  received     3.958 MiB  last 2 s:  16.600 Mbps  path: R1-R2-R4
+t=20.000 s  received     8.555 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=22.000 s  received    13.152 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+*** t=24.000 s: link R2<->R4 FAILED (all packets dropped in both directions)
+t=24.000 s  received    17.749 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=26.000 s  received    17.749 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=28.000 s  received    17.749 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=30.000 s  received    17.749 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+*** t=32.000 s: link R2<->R4 RESTORED
+t=32.000 s  received    18.430 MiB  last 2 s:   2.855 Mbps  path: R1-R3-R5-R4
+t=34.000 s  received    21.835 MiB  last 2 s:  14.283 Mbps  path: R1-R3-R5-R4
+t=36.000 s  received    26.431 MiB  last 2 s:  19.276 Mbps  path: R1-R3-R5-R4
+t=38.000 s  received    31.031 MiB  last 2 s:  19.293 Mbps  path: R1-R2-R4 and R1-R3-R5-R4
+t=40.000 s  received    35.628 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=42.000 s  received    40.225 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=44.000 s  received    44.822 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=46.000 s  received    49.418 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=48.000 s  received    54.015 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+*** t=50.000 s: link R1<->R2 FAILED (all packets dropped in both directions)
+t=50.000 s  received    58.612 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=52.000 s  received    58.626 MiB  last 2 s:   0.058 Mbps  path: R1-R2-R4
+t=54.000 s  received    58.626 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=56.000 s  received    58.626 MiB  last 2 s:   0.000 Mbps  path: -   <-- STALLED
+t=58.000 s  received    60.007 MiB  last 2 s:   5.792 Mbps  path: R1-R3-R5-R4
+t=60.000 s  received    64.396 MiB  last 2 s:  18.413 Mbps  path: R1-R3-R5-R4
+*** t=62.000 s: link R1<->R2 RESTORED
+t=62.000 s  received    68.994 MiB  last 2 s:  19.282 Mbps  path: R1-R3-R5-R4
+t=64.000 s  received    73.589 MiB  last 2 s:  19.276 Mbps  path: R1-R3-R5-R4
+t=66.000 s  received    78.188 MiB  last 2 s:  19.287 Mbps  path: R1-R2-R4 and R1-R3-R5-R4
+t=68.000 s  received    82.783 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=70.000 s  received    87.381 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=72.000 s  received    91.978 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=74.000 s  received    96.575 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=76.000 s  received   101.170 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=78.000 s  received   105.767 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=80.000 s  received   110.365 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=82.000 s  received   114.962 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=84.000 s  received   119.557 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=86.000 s  received   124.154 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=88.000 s  received   128.751 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=90.000 s  received   133.349 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=92.000 s  received   137.944 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=94.000 s  received   142.541 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=96.000 s  received   147.138 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=98.000 s  received   151.736 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=100.000 s  received   156.333 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=102.000 s  received   160.928 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+t=104.000 s  received   165.525 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=106.000 s  received   170.122 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=108.000 s  received   174.720 MiB  last 2 s:  19.282 Mbps  path: R1-R2-R4
+t=110.000 s  received   179.315 MiB  last 2 s:  19.276 Mbps  path: R1-R2-R4
+*** t=110.297 s: transfer COMPLETE (188743680 bytes received)
+t=112.000 s  received   180.000 MiB  last 2 s:   2.872 Mbps  path: R1-R2-R4
+(progress printing stops: file fully delivered)
+
+BytesReceived = 188743680 (180.000 MiB) -> full file received
+
+--- FlowMonitor summary (TCP flows) ---
+Flow 1: 10.33.1.2:49153 -> 10.33.4.2:5000  (TCP data, A->B)
+  Tx packets / bytes  : 130592 / 195877660
+  Rx packets / bytes  : 130441 / 195656936
+  Lost packets        : 151
+  Avg end-to-end delay: 40.963 ms
+  Throughput          : 14.345 Mbps (over 109.118 s)
+Flow 2: 10.33.4.2:5000 -> 10.33.1.2:49153  (TCP ACKs, B->A)
+  Tx packets / bytes  : 65355 / 3399888
+  Rx packets / bytes  : 65336 / 3398900
+  Lost packets        : 19
+  Avg end-to-end delay: 10.797 ms
+  Throughput          : 0.289 Mbps (over 94.088 s)
+(OLSR routing tables at 16, 28, 40, 58, 74 s written to part3_olsr-routes-fail24s.txt)
