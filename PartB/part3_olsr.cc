@@ -15,7 +15,7 @@ using namespace ns3;
 
 NS_LOG_COMPONENT_DEFINE("Part3Olsr");
 
-
+// Two-way packet-drop failure: a 100 % packet error model on both ends of a link
 struct FailableLink
 {
     std::string name;
@@ -145,6 +145,10 @@ int main(int argc, char* argv[])
     // TCP segment size = SendSize, so each 1448-byte write is one TCP segment (ns-3 default is 536 bytes)
     Config::SetDefault("ns3::TcpSocket::SegmentSize", UintegerValue(1448));
 
+    // SYN retransmission timeout = 1 s (RFC 6298; ns-3 default is the older 3 s).
+    // OLSR needs ~10.5 s to build the R1<->R4 routes, so the SYNs sent before that
+    // are dropped; with 1 s the retries are at 2.2, 4.2, 8.2, 16.2 s and the
+    // connection opens before the first failure (with 3 s: 4.2, 10.2, 22.2, 46.2 s).
     Config::SetDefault("ns3::TcpSocket::ConnTimeout", TimeValue(Seconds(1)));
 
     // Nodes
@@ -180,7 +184,7 @@ int main(int argc, char* argv[])
     NetDeviceContainer lanA = buildLan(R(1), hostA, switches.Get(0));
     NetDeviceContainer lanB = buildLan(R(4), hostB, switches.Get(1));
 
-    // Core point-to-point linkS
+    // Core point-to-point links
     PointToPointHelper p2p;
     p2p.SetDeviceAttribute("DataRate", DataRateValue(DataRate("20Mbps")));
     p2p.SetChannelAttribute("Delay", TimeValue(MilliSeconds(5)));
@@ -192,7 +196,7 @@ int main(int argc, char* argv[])
     NetDeviceContainer d45 = p2p.Install(R(4), R(5));
 
     // Internet stack 
-    // Routers: OLSR ( static for directly connected networks)
+    // Routers: OLSR (+ static for directly connected networks)
     OlsrHelper olsr;
     olsr.ExcludeInterface(R(1), 1); // interface 1 = LAN A (no OLSR neighbours there)
     olsr.ExcludeInterface(R(4), 1); // interface 1 = LAN B
