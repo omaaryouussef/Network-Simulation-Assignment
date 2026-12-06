@@ -28,3 +28,9 @@ Run commands:
     ./ns3 run "scratch/q4_ospf_failure" 2>&1 | tee q4-metric2.txt
     ./ns3 run "scratch/q4_ospf_failure --fastMetric=8 --stopTime=150" 2>&1 | tee q4-metric8.txt
 
+# Part D: ARP and IP Fragmentation Trace Audit
+
+Run commands:
+
+    ./ns3 run "scratch/finalquestion" 2>&1 | tee fq-3000.txt
+    ./ns3 run "scratch/finalquestion --size=600" 2>&1 | tee fq-600.txt
