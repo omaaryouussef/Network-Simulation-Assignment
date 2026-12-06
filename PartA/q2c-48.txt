@@ -1,0 +1,37 @@
+Consolidate compiler generated dependencies of target scratch_q2c
+
+ MaxBytes = 48 MiB (50331648 bytes) ===
+BytesReceived = 50331648 (48.000 MiB) -> transfer COMPLETE
+
+--- FlowMonitor summary ---
+Flow 1: 10.22.1.2:49153 -> 10.22.6.2:5000  (TCP data, A->B)
+  Tx packets / bytes : 34763 / 52139328
+  Rx packets / bytes : 34763 / 52139328
+  Lost packets       : 0 (0.000 %)
+  Avg end-to-end delay: 23.718 ms
+  Throughput         : 29.685 Mbps (over 14.052 s)
+Flow 2: 10.22.6.2:5000 -> 10.22.1.2:49153  (TCP ACKs, B->A)
+  Tx packets / bytes : 17383 / 903920
+  Rx packets / bytes : 17383 / 903920
+  Lost packets       : 0 (0.000 %)
+  Avg end-to-end delay: 12.107 ms
+  Throughput         : 0.516 Mbps (over 14.026 s)
+Total: Tx 52146 pkts / 53043248 B, Rx 52146 pkts / 53043248 B
+
+--- packets sent on each core link ---
+  R1->R2          0 pkts            0 B   unused
+  R2->R1      17383 pkts       938686 B   TCP ACKs
+  R1->R3      34763 pkts     52208854 B   TCP data
+  R3->R1          0 pkts            0 B   unused
+  R2->R3          0 pkts            0 B   unused
+  R3->R2          0 pkts            0 B   unused
+  R2->R4          0 pkts            0 B   unused
+  R4->R2      17383 pkts       938686 B   TCP ACKs
+  R3->R5      34763 pkts     52208854 B   TCP data
+  R5->R3          0 pkts            0 B   unused
+  R4->R5          0 pkts            0 B   unused
+  R5->R4          0 pkts            0 B   unused
+  R4->R6          0 pkts            0 B   unused
+  R6->R4      17383 pkts       938686 B   TCP ACKs
+  R5->R6      34763 pkts     52208854 B   TCP data
+  R6->R5          0 pkts            0 B   unused

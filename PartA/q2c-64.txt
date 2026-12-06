@@ -1,0 +1,39 @@
+Consolidate compiler generated dependencies of target scratch_q2c
+[  0%] Building CXX object scratch/CMakeFiles/scratch_q2c.dir/q2c.cc.o
+[  0%] Linking CXX executable ../../build/scratch/ns3.42-q2c-default
+
+ MaxBytes = 64 MiB (67108864 bytes) ===
+BytesReceived = 67108864 (64.000 MiB) -> transfer COMPLETE
+
+--- FlowMonitor summary ---
+Flow 1: 10.22.1.2:49153 -> 10.22.6.2:5000  (TCP data, A->B)
+  Tx packets / bytes : 46349 / 69519016
+  Rx packets / bytes : 46349 / 69519016
+  Lost packets       : 0 (0.000 %)
+  Avg end-to-end delay: 23.724 ms
+  Throughput         : 29.753 Mbps (over 18.692 s)
+Flow 2: 10.22.6.2:5000 -> 10.22.1.2:49153  (TCP ACKs, B->A)
+  Tx packets / bytes : 23176 / 1205156
+  Rx packets / bytes : 23176 / 1205156
+  Lost packets       : 0 (0.000 %)
+  Avg end-to-end delay: 12.106 ms
+  Throughput         : 0.516 Mbps (over 18.667 s)
+Total: Tx 69525 pkts / 70724172 B, Rx 69525 pkts / 70724172 B
+
+--- packets sent on each core link ---
+  R1->R2          0 pkts            0 B   unused
+  R2->R1      23176 pkts      1251508 B   TCP ACKs
+  R1->R3      46349 pkts     69611714 B   TCP data
+  R3->R1          0 pkts            0 B   unused
+  R2->R3          0 pkts            0 B   unused
+  R3->R2          0 pkts            0 B   unused
+  R2->R4          0 pkts            0 B   unused
+  R4->R2      23176 pkts      1251508 B   TCP ACKs
+  R3->R5      46349 pkts     69611714 B   TCP data
+  R5->R3          0 pkts            0 B   unused
+  R4->R5          0 pkts            0 B   unused
+  R5->R4          0 pkts            0 B   unused
+  R4->R6          0 pkts            0 B   unused
+  R6->R4      23176 pkts      1251508 B   TCP ACKs
+  R5->R6      46349 pkts     69611714 B   TCP data
+  R6->R5          0 pkts            0 B   unused
