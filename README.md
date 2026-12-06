@@ -3,5 +3,14 @@
 ns-3 version: ns-3.42
 
 Run commands (from ~/ns-allinone-3.42/ns-3.42):
+    
     ./ns3 run "scratch/lan-ping" 2>&1 | tee lan-ping-72.txt
     ./ns3 run "scratch/lan-ping --size=96" 2>&1 | tee lan-ping-96.txt
+
+# Part A: Static Routing and File Transfer
+
+Run commands:
+
+./ns3 run "scratch/q2c" 2>&1 | tee q2c-64.txt
+./ns3 run "scratch/q2c --maxMiB=48" 2>&1 | tee q2c-48.txt
+
